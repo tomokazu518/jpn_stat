@@ -1,0 +1,24 @@
+---
+description: Obsidian の Vault の場所と、記録するときの手順
+alwaysApply: true
+---
+
+# Obsidian
+
+Vault は、次のうち実在するパスを使う。
+
+- Mac: `/Users/tomokazu/Documents/Obsidian Vault`（`/Users/tomokazu/obsidian-vault` も同じ）
+- Kubuntu: `/home/tomokazu/ドキュメント/Obsidian Vault`
+- Dev Container: `/home/user/obsidian`。ここが無いときは `/home/tomokazu/ドキュメント/Obsidian Vault`
+
+どれも無いときはノートを作らず、見えているパスを伝える。
+
+## 記録
+
+`Obsidianに入れて` または `記録して` と言われたときだけ Markdown を作る。手順・設定・原因と対処・あとから使うパスだけを書き、チャット全文は書かない。コンピュータの設定は「コンピュータ設定関連/」に置く。Kubuntu 固有のものは「コンピュータ設定関連/Kubuntu/」。
+
+設定や手順が残った会話の最後では、一度だけ「Obsidianに残しますか？」と聞く。承認前には書かない。書いたあとは保存先を示し、そのチャットは履歴から削除してよいと伝える。チャット履歴は削除しない。
+
+## 参照
+
+ノートを探すときは、上の Vault をファイルとして直接読む。

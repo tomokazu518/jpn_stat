@@ -27,7 +27,9 @@
     "source=r-devcontainer-tinytex,target=/home/user/.TinyTeX,type=volume",
     "source=r-devcontainer-local,target=/home/user/.local,type=volume",
     "source=${localEnv:HOME}/r-devcontainer,target=/home/user/r-devcontainer,type=bind",
-    "source=${localEnv:HOME}/.ssh,target=/home/user/.ssh,type=bind"
+    "source=${localEnv:HOME}/.ssh,target=/home/user/.ssh,type=bind",
+    "source=${localEnv:HOME}/obsidian-vault,target=/home/user/obsidian,type=bind",
+    "source=${localEnv:HOME}/obsidian-vault,target=/home/tomokazu/ドキュメント/Obsidian Vault,type=bind"
   ],
   "postStartCommand": "bash /home/user/r-devcontainer/scripts/post-start-container.sh",
   "waitFor": "postStartCommand",
