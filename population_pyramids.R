@@ -17,10 +17,23 @@ PATH_HIST <- "files/pyramidDataPP2023J_n.xlsx"
 PATH_PROJ <- "files/1-9.xlsx"
 
 # 1960~2020年（国勢調査ベース）
-download.file(URL_HIST, destfile = PATH_HIST, method = "curl", quiet = TRUE)
+# ipss.go.jp は User-Agent がない curl を 403 で拒否する
+download.file(
+  URL_HIST,
+  destfile = PATH_HIST,
+  method = "curl",
+  quiet = TRUE,
+  extra = "-A Mozilla/5.0"
+)
 
 # 2020~2070年（将来推計）出生中位，死亡中位
-download.file(URL_PROJ, destfile = PATH_PROJ, method = "curl", quiet = TRUE)
+download.file(
+  URL_PROJ,
+  destfile = PATH_PROJ,
+  method = "curl",
+  quiet = TRUE,
+  extra = "-A Mozilla/5.0"
+)
 
 parse_age <- function(x) {
   x <- str_trim(as.character(x))
